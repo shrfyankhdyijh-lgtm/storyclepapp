@@ -1,0 +1,18 @@
+{
+  "id": "story_quote_02",
+  "category": "motivational",
+  "title_fa": "جمله انگیزشی",
+  "is_premium": false,
+  "duration_sec": 7,
+  "output_profiles": ["story_9x16", "reel_9x16_safe", "feed_4x5", "square_1x1", "landscape_16x9"],
+  "default_profile": "story_9x16",
+  "media_slots": [
+    {"index": 0, "type": "image", "time_start": 0.0, "time_end": 7.0, "kenburns": "zoom_in"}
+  ],
+  "text_layers": [
+    {"id": "quote", "default_fa": "هر روز، یک شروع تازه است", "font": "Vazirmatn", "size_pct": 0.07, "pos_pct": {"x": 0.5, "y": 0.48}, "align": "center", "color": "#FFFFFF", "stroke": "#171717", "fade_in": 0.5, "fade_out": 0.5}
+  ],
+  "transition": "fade",
+  "music": null,
+  "watermark": "bottom_right"
+}

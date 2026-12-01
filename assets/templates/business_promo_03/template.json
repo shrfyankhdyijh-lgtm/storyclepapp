@@ -1,0 +1,19 @@
+{
+  "id": "business_promo_03",
+  "category": "business",
+  "title_fa": "معرفی کسب‌وکار",
+  "is_premium": true,
+  "duration_sec": 10,
+  "output_profiles": ["story_9x16", "reel_9x16_safe", "feed_4x5", "square_1x1", "landscape_16x9"],
+  "default_profile": "reel_9x16_safe",
+  "media_slots": [
+    {"index": 0, "type": "image", "time_start": 0.0, "time_end": 5.0, "kenburns": "zoom_in"},
+    {"index": 1, "type": "image", "time_start": 5.0, "time_end": 10.0, "kenburns": "pan_left"}
+  ],
+  "text_layers": [
+    {"id": "brand", "default_fa": "برند شما، یک انتخاب بهتر", "font": "Vazirmatn", "size_pct": 0.065, "pos_pct": {"x": 0.5, "y": 0.42}, "align": "center", "color": "#FFFFFF", "stroke": "#000000", "fade_in": 0.3, "fade_out": 0.4}
+  ],
+  "transition": "fade",
+  "music": null,
+  "watermark": "bottom_right"
+}

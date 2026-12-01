@@ -1,0 +1,19 @@
+{
+  "id": "birthday_01",
+  "category": "birthday",
+  "title_fa": "تولد شاد",
+  "is_premium": true,
+  "duration_sec": 8,
+  "output_profiles": ["story_9x16", "reel_9x16_safe", "feed_4x5", "square_1x1", "landscape_16x9"],
+  "default_profile": "story_9x16",
+  "media_slots": [
+    {"index": 0, "type": "image", "time_start": 0.0, "time_end": 4.0, "kenburns": "zoom_in"},
+    {"index": 1, "type": "image", "time_start": 4.0, "time_end": 8.0, "kenburns": "pan_left"}
+  ],
+  "text_layers": [
+    {"id": "title", "default_fa": "تولدت مبارک", "font": "Lalezar", "size_pct": 0.08, "pos_pct": {"x": 0.5, "y": 0.22}, "align": "center", "color": "#FFFFFF", "stroke": "#000000", "fade_in": 0.4, "fade_out": 0.4}
+  ],
+  "transition": "fade",
+  "music": null,
+  "watermark": "bottom_right"
+}
